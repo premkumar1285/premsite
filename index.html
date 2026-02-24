@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prem Kumar | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<nav>
+
+<h1 class="logo">PremKumar</h1>
+
+<style>
+.logo {
+  font-family: "Poppins", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #333;
+}
+</style>
+
+
+    <ul>
+    <li><a href="#about">👨‍💻 About</a></li>
+    <li><a href="#projects">🛠 Projects</a></li>
+    <li><a href="#skills">💡 Skills</a></li>
+    <li><a href="#contact">✉️ Contact</a></li>
+</ul>
+
+    <button id="theme-toggle">🌙</button>
+</nav>
+</header>
+
+<section id="hero" data-animate>
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-content">
+        <img src="images/profile.jpg" alt="Profile Picture" class="profile-pic">
+        <h2>Hello, I'm <span>Prem Kumar</span></h2>
+        <p>I am a <span id="typing"></span></p>
+        <a href="assets/resume.pdf" class="btn" download>Download Resume</a>
+    </div>
+</section>
+
+<section id="about" data-animate>
+    <h2 class="section-title">💻 About Me</h2>
+
+    <p>
+        Hello! I’m Prem Kumar, a passionate web developer and tech enthusiast. I specialize in turning ideas into clean, responsive, and interactive websites and applications. Beyond coding, I enjoy exploring emerging technologies, experimenting with UI/UX design, and continuously expanding my skills. My goal is to build projects that are not only creative but also deliver real value to users and clients.
+    </p>
+</section>
+
+
+<section id="projects" data-animate>
+<h2 class="section-title">🛠 Projects</h2>
+<div class="projects-grid">
+    <div class="project-card" data-tilt>
+        <div class="project-info">
+            <h3>Portfolio Website</h3>
+            <p>Responsive personal portfolio with modern gradient theme.</p>
+        </div>
+    </div>
+    <div class="project-card" data-tilt>
+    <div class="project-info">
+        <h3>Bookmark Storage</h3>
+        <p>A web application to securely store, organize, and share bookmarks efficiently.</p>
+    </div>
+</div>
+
+<div class="project-card" data-tilt>
+    <div class="project-info">
+        <h3>Photo Editor</h3>
+        <p>A web-based tool for enhancing and editing images with an intuitive modern UI.</p>
+    </div>
+</div>
+
+</section>
+
+<section id="skills" data-animate>
+    <h2 class="section-title">💡 Skills</h2>
+    <div class="skills-grid">
+        <div class="skill">
+            <h3>💻 HTML/CSS</h3>
+            <div class="skill-bar"><div class="skill-level" data-level="90%"></div></div>
+        </div>
+        <div class="skill">
+            <h3>📝 JavaScript</h3>
+            <div class="skill-bar"><div class="skill-level" data-level="80%"></div></div>
+        </div>
+        <div class="skill">
+            <h3>⚛️ React</h3>
+            <div class="skill-bar"><div class="skill-level" data-level="70%"></div></div>
+        </div>
+        <div class="skill">
+            <h3>☁️ Networking & Cloud</h3>
+            <div class="skill-bar"><div class="skill-level" data-level="75%"></div></div>
+        </div>
+        <div class="skill">
+            <h3>📊 Excel</h3>
+            <div class="skill-bar"><div class="skill-level" data-level="80%"></div></div>
+        </div>
+        <div class="skill">
+            <h3>🗄 SQL</h3>
+            <div class="skill-bar"><div class="skill-level" data-level="70%"></div></div>
+        </div>
+    </div>
+</section>
+
+
+<section id="contact" class="fade">
+    <h2>Contact Me 📬</h2>
+
+    <form action="https://formspree.io/f/mjgepgdn" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="_replyto" placeholder="Your Email" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message ✉️</button>
+    </form>
+
+    <div class="social-icons">
+        <a href="https://github.com/premkumar1285" target="_blank">🐱 GitHub</a>
+        <a href="https://www.linkedin.com/in/premkumar-s-a864a0381" target="_blank">💼 LinkedIn</a>
+    </div>
+</section>
+
+
+<footer>
+<p>&copy;Prem Kumar | personal site</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
